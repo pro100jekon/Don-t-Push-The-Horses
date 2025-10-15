@@ -11,7 +11,6 @@ public abstract class HorseMixin extends AbstractHorseEntity {
 
     protected HorseMixin(EntityType<? extends AbstractHorseEntity> entityType, World world) {
         super(entityType, world);
-        System.out.println("HorseMixin");
     }
 
     @Override
